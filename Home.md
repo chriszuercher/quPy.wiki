@@ -1,6 +1,6 @@
 Welcome to the quPy wiki! This should be the new place for technical discussions about quPY. It was created to move the technical aspects out of the A&H forum (http://community.allen-heath.com/forums/topic/custom-made-fx-mute-foot-switch-tcpip/page/4) and start collaboration on this project.
 
-For the moment it is just an unstrtcutred gathering of information. Maybe we will clean up it later ;-)
+For the moment it is just an unstuctured gathering of information. Maybe we will clean up it later ;-)
 
 The dirname thing: This is nothing more than a bash command that finds the name of the current directory. It ensures that from which working directory ever you start the script, it knows where it lives itself.
 
